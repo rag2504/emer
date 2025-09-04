@@ -125,10 +125,13 @@ const Home = ({ onOpenChat }) => {
           <p className="text-xl text-emerald-100 mb-8 leading-relaxed">
             Click the chat widget in the bottom-right corner to experience our intelligent chatbot in action!
           </p>
-          <div className="inline-flex items-center space-x-2 bg-white/20 text-white px-6 py-3 rounded-full text-lg font-medium backdrop-blur-sm">
+          <button 
+            onClick={onOpenChat}
+            className="inline-flex items-center space-x-2 bg-white/20 text-white px-6 py-3 rounded-full text-lg font-medium backdrop-blur-sm hover:bg-white/30 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-white/30"
+          >
             <MessageSquare className="w-5 h-5" />
             <span>Try the chat widget now →</span>
-          </div>
+          </button>
         </div>
       </div>
 
