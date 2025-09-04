@@ -1,13 +1,21 @@
-import React, { useState } from 'react';
+import React, { useState, forwardRef, useImperativeHandle } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 import ChatWindow from './ChatWindow';
 
-const ChatWidget = () => {
+const ChatWidget = forwardRef((props, ref) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleChat = () => {
     setIsOpen(!isOpen);
   };
+
+  const openChat = () => {
+    setIsOpen(true);
+  };
+
+  useImperativeHandle(ref, () => ({
+    openChat
+  }));
 
   return (
     <>
