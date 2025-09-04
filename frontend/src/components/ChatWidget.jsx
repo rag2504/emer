@@ -13,7 +13,7 @@ const ChatWidget = () => {
     <>
       {/* Chat Window */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 z-50 animate-in slide-in-from-bottom-2 duration-300">
+        <div className="fixed bottom-24 right-20 z-50 animate-in slide-in-from-bottom-2 duration-300">
           <ChatWindow onClose={() => setIsOpen(false)} />
         </div>
       )}
