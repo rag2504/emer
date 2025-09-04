@@ -145,16 +145,24 @@ const Home = ({ onOpenChat }) => {
 };
 
 function App() {
+  const chatWidgetRef = useRef(null);
+
+  const handleOpenChat = () => {
+    if (chatWidgetRef.current) {
+      chatWidgetRef.current.openChat();
+    }
+  };
+
   return (
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
+          <Route path="/" element={<Home onOpenChat={handleOpenChat} />}>
+            <Route index element={<Home onOpenChat={handleOpenChat} />} />
           </Route>
         </Routes>
         {/* Chatbot Widget - Available on all pages */}
-        <ChatWidget />
+        <ChatWidget ref={chatWidgetRef} />
       </BrowserRouter>
     </div>
   );
