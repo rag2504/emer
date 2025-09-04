@@ -21,7 +21,7 @@ const ChatWidget = () => {
       {/* Floating Widget Button */}
       <button
         onClick={toggleChat}
-        className={`fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-emerald-300 ${
+        className={`fixed bottom-6 right-20 z-50 w-14 h-14 rounded-full shadow-lg transition-all duration-300 hover:scale-110 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-emerald-300 ${
           isOpen 
             ? 'bg-red-500 hover:bg-red-600' 
             : 'bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700'
