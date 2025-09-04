@@ -53,6 +53,8 @@ const ChatWidget = forwardRef((props, ref) => {
       </button>
     </>
   );
-};
+});
+
+ChatWidget.displayName = 'ChatWidget';
 
 export default ChatWidget;
